@@ -122,7 +122,7 @@ proper_nouns_input = st.sidebar.text_input("Proper Nouns (comma separated)", val
 custom_stop_words = {word.strip() for word in proper_nouns_input.split(",") if word.strip()}
 
 # --- Main UI ---
-st.title("📚 DHRI Text Analysis Tool")
+st.title("DHRI Text Analysis Tool")
 text_data = st.text_area("Paste your text here (separate paragraphs with a blank line):", height=300)
 
 if text_data:
@@ -216,4 +216,5 @@ if text_data:
         st.download_button("Download Detailed CSV", csv, f"{text_title}_analysis.csv", "text/csv")
 
 else:
+
     st.info("Please enter text to begin analysis.")
